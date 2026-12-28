@@ -133,16 +133,16 @@ Register: `WORKSHOP_COMMENTS.md`, keyed by the recipient's Workshop id. Drafted 
 
 | Recipient | Id | State |
 |---|---|---|
-| Colorful Coats - Vanilla Animals Expanded! (purpleyam, original) | 2398446130 | drafted, new row |
-| Vanilla Animals Expanded - Endangered (Oskar Potocki) | 2366589898 | drafted, new row (page author to read before posting) |
+| Colorful Coats - Vanilla Animals Expanded! (purpleyam, original) | 2398446130 | posted 2026-11-22 |
+| Vanilla Animals Expanded - Endangered (Oskar Potocki) | 2366589898 | posted 2026-11-22 (page author to read before posting) |
 | Vanilla Animals Expanded (Oskar Potocki, Sarg Bjornson) | 2871933948 | posted 2026-11-18: this mod joins `Covers`, nothing to post |
 | Vanilla Expanded Framework | 2023507013 | posted 2026-09-22: joins `Covers` |
-| Yuran Shrine Japanese Architecture (Caoyuanfei) | 3671664434 | drafted, new row |
-| Korean Style Furniture (milple, 밀크애플) | 3733695302 | drafted, new row |
-| RimLife Expansion Terrain and Floor (daylight) | 2289110791 | drafted, new row |
-| [KCB] Plant Pot Deco (Kimchibok) | 3575201181 | drafted, new row |
-| Spidercamp's Decorative Plants (Continued) (Spidercamp) | 2453107898 | drafted, new row |
-| Fishing Decorative (elun982697019) | 2981211719 | drafted, new row |
+| Yuran Shrine Japanese Architecture (Caoyuanfei) | 3671664434 | posted 2026-11-22 |
+| Korean Style Furniture (milple, 밀크애플) | 3733695302 | posted 2026-11-22 |
+| RimLife Expansion Terrain and Floor (daylight) | 2289110791 | posted 2026-11-22 |
+| [KCB] Plant Pot Deco (Kimchibok) | 3575201181 | posted 2026-11-22 |
+| Spidercamp's Decorative Plants (Continued) (Spidercamp) | 2453107898 | posted 2026-11-22 |
+| Fishing Decorative (elun982697019) | 2981211719 | posted 2026-11-22 |
 
 Gallery set mods already `posted` in the register (body, clothes, hair, face and Facial Animation stack): this mod joins their `Covers` and posts nothing (register updated 2026-11-22): 3798082132, 3799726535, 3527486510, 2986402536, 3559870636, 3751997843, 3214172563, 1635901197, 2581693737, 2816938779, 2889716301, 3745223213, 3790129900, 3694711465, 3753978140, 3685072616, 3609895011, 3721489042. Ponpeco Accessories (3298397484) and Cuter Kids (3807706870) are `not_applicable` (comments closed, or page creator unread): they only join `Covers`.
 
