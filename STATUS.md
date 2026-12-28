@@ -9,7 +9,7 @@ packageId:    nelim.colorfulcoats.vae
 repo:         Rimworld-Colorful-Coats-Vanilla-Animals-Expanded-Renew
 visibility:   public
 detached:     yes
-workflow_stage: cleanUp[1.0.0]
+workflow_stage: dormant[1.0.0]
 licence:      silent
 port_licence: MIT (port additions only)
 licence_at:   Steam description, public profile, local original files, GitHub repository search
@@ -35,7 +35,7 @@ echo_review_sha: 4a76d0ecb24fbda2e516e354926b4d48edcfd72d
 preview_source_decision: redo, 2026-11-22
 social_preview_sha256: f572fb92629ffb78bf540a3972b46e944427930a5bc286b489850b61a41b67ea
 session:      local_c65c6b29-02cc-4259-aea8-4a072cdc5267
-updated:      2026-12-28 replay 14.a..14.j: stage cleanUp[1.0.0], owner yes relayed by Luciole, first open 14.c. Before: 2026-11-22 (audit replay postOnSteam.. typed by Virginie: stage runNoRegression, first open 14.a; 1.0.0 sent, run 45073534104; gallery validated; gallery redo 2, 6, 9 accepted, ticket 6164 3/3; NPT sync 2026-11-22: only Miel and Soren roster steps added, not used here; protocols read d34b4b84)
+updated:      2026-12-28 replays 14.a..14.j and 14.c..14.e: stage dormant[1.0.0], owner yes relayed by Luciole; nothing to remove from the WSL cache. Before: 2026-11-22 (audit replay postOnSteam.. typed by Virginie: stage runNoRegression, first open 14.a; 1.0.0 sent, run 45073534104; gallery validated; gallery redo 2, 6, 9 accepted, ticket 6164 3/3; NPT sync 2026-11-22: only Miel and Soren roster steps added, not used here; protocols read d34b4b84)
 protocols_read_sha: 147431fa3da44f45d56a9125c9b3519fff7a3e88
 ---
 
