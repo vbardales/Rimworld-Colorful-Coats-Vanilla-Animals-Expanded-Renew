@@ -9,7 +9,7 @@ packageId:    nelim.colorfulcoats.vae
 repo:         Rimworld-Colorful-Coats-Vanilla-Animals-Expanded-Renew
 visibility:   public
 detached:     yes
-workflow_stage: runNoRegression[1.0.0]
+workflow_stage: cleanUp[1.0.0]
 licence:      silent
 port_licence: MIT (port additions only)
 licence_at:   Steam description, public profile, local original files, GitHub repository search
@@ -29,7 +29,7 @@ remaining:
   - feature: compatibility test with Animal Variety Coats 1511926373 (Virginie, 2026-11-13): static check found 0 overlapping defNames (it patches 34 vanilla kinds, this mod 40 AEXP_*); a Pickle scenario with both mods would settle runtime texture clash; AVC is in no dep map: ask NPT for the step or map, tell PiI the Workshop id stays protected
   - feature: gallery scenarios polish (TM relay of Audit rule 2026-10-18): per shot refine clothes, hair, props, other-mod objects; Nelim as protagonist; look first in PickleTools/ColonistRace/docs CATALOGUE-*, FACE-PARTS, GALLERY-PROPS.md; props are asked of Cat (AGENTS, Gallery, Cat and NPT)
   - unverified: 1.7 diagnostic (AUDIT.md, Passe 1.7), English, six tickets filed 2026-10-19, results read 2026-10-25 and 2026-11-02: no-odyssey 2/2 (2 loadaudit skipped, map lacks LoadAudit, not a 1.7 defect), with-odyssey 1/1, endangered 1/1, coats 5/5, loadaudit 2/2 green (20261027-195906-491-2500); rare-plain RED twice (Log.Error "Grammar unresolvable. Root 'r_ritualName'", vanilla Ideology festival namer, reproducible, cause on 1.7 not proven), parked in Tests/Pickle/Parked/17-rare-plain-2 with RELEASE.md; next: find why the namer fails on the 1.7 map (ask NPT if a step or map is at fault), replay alone; tested_1_7 stays absent until rare-plain is green or judged not a mod defect; no <li>1.7</li> before a green run; greens kept in Tests/Pickle/Evidence/17-*
-  - done 2026-12-28 (14.a, on 821581d, English, azure, played by Sylve on the owner's word relayed by Luciole): the six non-regression tickets of 2026-11-22 replayed as azure copies, 15 scenarios of 15 green, 0 skipped: no-odyssey 2, odyssey 2, endangered 3, coats 5, rare-tiger-plain 1, loadaudit 2 (evidence Tests/Pickle/Inbox/nr-*); the six original auto tickets cancelled. Next: 14.j, move to `cleanUp[1.0.0]`, needs the owner's yes. The 1.7 diagnostic (rare-plain red) stays open, see its line.
+  - done 2026-12-28 (14.a, on 821581d, English, azure, played by Sylve on the owner's word relayed by Luciole): the six non-regression tickets of 2026-11-22 replayed as azure copies, 15 scenarios of 15 green, 0 skipped: no-odyssey 2, odyssey 2, endangered 3, coats 5, rare-tiger-plain 1, loadaudit 2 (evidence Tests/Pickle/Inbox/nr-*); the six original auto tickets cancelled. Next: 14.c, the clean-up. The 1.7 diagnostic (rare-plain red) stays open, see its line.
   - decided 2026-10-02 (Virginie): manual scenario G is not applicable, as in the other Colorful Coats ports; existing animals recolour on adding the mod and revert on removing it. Recorded in TEST_SCENARIOS.md
   - feature: PUBLICATION.md open points: gallery order (after the gallery is played), thank-you messages (owner voice, after the item is public)
 code_review_sha: 2f56f54a0f0f6cc514ba60b8554e199caccb0546
@@ -40,8 +40,8 @@ echo_review_sha: 4a76d0ecb24fbda2e516e354926b4d48edcfd72d
 preview_source_decision: redo, 2026-11-22
 social_preview_sha256: f572fb92629ffb78bf540a3972b46e944427930a5bc286b489850b61a41b67ea
 session:      local_c65c6b29-02cc-4259-aea8-4a072cdc5267
-updated:      2026-11-22 (audit replay postOnSteam.. typed by Virginie: stage runNoRegression, first open 14.a; 1.0.0 sent, run 45073534104; gallery validated; gallery redo 2, 6, 9 accepted, ticket 6164 3/3; NPT sync 2026-11-22: only Miel and Soren roster steps added, not used here; protocols read d34b4b84)
-protocols_read_sha: dcfd14ae14dea5b3901b3582d8de41847d15a96d
+updated:      2026-12-28 replay 14.a..14.j: stage cleanUp[1.0.0], owner yes relayed by Luciole, first open 14.c. Before: 2026-11-22 (audit replay postOnSteam.. typed by Virginie: stage runNoRegression, first open 14.a; 1.0.0 sent, run 45073534104; gallery validated; gallery redo 2, 6, 9 accepted, ticket 6164 3/3; NPT sync 2026-11-22: only Miel and Soren roster steps added, not used here; protocols read d34b4b84)
+protocols_read_sha: 147431fa3da44f45d56a9125c9b3519fff7a3e88
 ---
 
 # Colorful Coats - Vanilla Animals Expanded! Renew — status
